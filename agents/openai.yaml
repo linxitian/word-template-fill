@@ -1,0 +1,4 @@
+interface:
+  display_name: "Word 模板原样填充"
+  short_description: "按 Word 模板排版文档，沿用原有字体、段落和图表样式"
+  default_prompt: "请用 $word-template-fill 按所附模板写一份 Word 文档。"

@@ -1,0 +1,10 @@
+# Inspect, fill and verify Word packages
+lxml>=5
+
+# Replace pictures and insert inline images
+Pillow>=10
+python-docx>=1.1
+
+# Check text coverage and measure rendered PDFs
+pypdf>=4
+pdfplumber>=0.11

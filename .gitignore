@@ -1,0 +1,20 @@
+# Local environments and caches
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+
+# Local templates, working files and exports
+~$*
+*.doc
+*.docx
+!/examples/bird-survey-en.docx
+!/examples/bird-survey-zh.docx
+*.docm
+*.dotx
+*.pdf
+map.json
+plan.json
+layout.json

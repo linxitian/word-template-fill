@@ -1,0 +1,67 @@
+{
+  "sha256": "ce1fadbe16abb7904ae9784aef0ca3031568fa44a1796bc78d4f5e578dd3cc8e",
+  "edits": [
+    {
+      "p": 1,
+      "old": "[Survey site]",
+      "text": "Willow Pond"
+    },
+    {
+      "p": 2,
+      "expect": "Date   [Date]         Weather   [Weather]",
+      "runs": {
+        "1": "16 May 2026",
+        "3": "Overcast"
+      }
+    },
+    {
+      "p": 8,
+      "old": "[Name]",
+      "text": "Mallard"
+    },
+    {
+      "p": 9,
+      "old": "[Location]",
+      "text": "East bank"
+    },
+    {
+      "p": 10,
+      "old": "00",
+      "text": "12"
+    }
+  ],
+  "reflow": [
+    {
+      "start": 4,
+      "end": 4,
+      "blocks": [
+        {
+          "from": 4,
+          "text": "Twelve mallards fed among the reeds on the east bank. A grey heron stood beside the spillway."
+        },
+        {
+          "from": 4,
+          "text": "Six barn swallows skimmed the open water."
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "table": 0,
+      "row": 1,
+      "values": [
+        [
+          "Grey heron",
+          "Spillway",
+          "1"
+        ],
+        [
+          "Barn swallow",
+          "Open water",
+          "6"
+        ]
+      ]
+    }
+  ]
+}
